@@ -1,0 +1,17 @@
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\bin\Debug\net8.0\ConsoleAppTask.exe
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\bin\Debug\net8.0\ConsoleAppTask.deps.json
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\bin\Debug\net8.0\ConsoleAppTask.runtimeconfig.json
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\bin\Debug\net8.0\ConsoleAppTask.dll
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\bin\Debug\net8.0\ConsoleAppTask.pdb
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.csproj.AssemblyReference.cache
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.AssemblyInfoInputs.cache
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.AssemblyInfo.cs
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.csproj.CoreCompileInputs.cache
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleA.5ECD2421.Up2Date
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.dll
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\refint\ConsoleAppTask.dll
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.pdb
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ConsoleAppTask.genruntimeconfig.cache
+C:\Users\Balqeyis\Desktop\ConsoleAppTask\ConsoleAppTask\obj\Debug\net8.0\ref\ConsoleAppTask.dll

@@ -1,0 +1,36 @@
+[
+  {
+    "Students": [
+      {
+        "Name": "AAA",
+        "SurName": "AAA",
+        "Id": 1
+      },
+      {
+        "Name": "CCC",
+        "SurName": "CCC",
+        "Id": 8
+      }
+    ],
+    "Name": "AA111",
+    "Type": 1,
+    "Id": 1
+  },
+  {
+    "Students": [
+      {
+        "Name": "BBB",
+        "SurName": "BBB",
+        "Id": 2
+      },
+      {
+        "Name": "DDD",
+        "SurName": "DDD",
+        "Id": 11
+      }
+    ],
+    "Name": "BB222",
+    "Type": 2,
+    "Id": 2
+  }
+]
